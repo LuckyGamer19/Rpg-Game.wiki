@@ -1,14 +1,8 @@
 Welcome to the Rpg-Game wiki!
 
-[Rpg-game Main Code:](https://github.com/LuckyGamer19/Rpg-Game/wiki/Main)
 
-[Rpg-game Person Code:](https://github.com/LuckyGamer19/Rpg-Game/wiki/Person)
 
-[rpg-game Hero Code:](https://github.com/LuckyGamer19/Rpg-Game/wiki/Hero)
+[RPG Game code V1](https://github.com/LuckyGamer19/Rpg-Game/wiki/Code-v1)
 
-[rpg-game Enemy Code:](https://github.com/LuckyGamer19/Rpg-Game/wiki/Enemy)
-
-[rpg-game Battle Code:](https://github.com/LuckyGamer19/Rpg-Game/wiki/Battle)
-
-[rpg-game story Code](https://github.com/LuckyGamer19/Rpg-Game/wiki/Story)
+[RPG Game code V2](https://github.com/LuckyGamer19/Rpg-Game/wiki/RPG-Game-code-V2)
 
